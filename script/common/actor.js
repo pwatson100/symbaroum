@@ -1,13 +1,14 @@
-import { isFoundryV14 } from './compatibility.js';
-import { getStatusEffect, localize } from './compatibility.js';
+import { isFoundryV14 } from "./compatibility.js";
+import { getStatusEffect, localize } from "./compatibility.js";
 import { modifierDialog } from "./item.js";
 import { prepareRollAttribute } from "../common/dialog.js";
 import { baseRoll } from "./roll.js";
 
 export class SymbaroumActor extends Actor {
-  prepareBaseData() {
-    console.log("SymbaroumActor - prepareBaseData");
+  prepareData() {
+    // console.log("SymbaroumActor - prepareBaseData");
     this._initializeData(this.system);
+    super.prepareData();
   }
 
   prepareDerivedData() {
